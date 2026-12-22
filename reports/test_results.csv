@@ -1,0 +1,11 @@
+test_id,test_name,status,details
+T01,No duplicate keys across all tables,PASS,duplicate_count=0
+T02,No missing required fields in fact table,PASS,null_count=0
+T03,Valid numeric & flag ranges,PASS,invalid_values=0
+T04,Referential integrity (fact -> all dimensions),PASS,"orphans(date=0, cust=0, merch=0, ch=0)"
+T05,Python total equals SQL total,PASS,"py=(11996, 57605805.22) vs sql=(11996, 57605805.22), diff=0.0000"
+T06,Python & SQL fraud-rule confusion matrices agree,PASS,rule_mismatches=0 of 6
+T07,Imbalanced fraud class realistic (1%-10%),PASS,fraud_rate=2.98% (358/11996)
+T08,Cross-midnight velocity bursts detected & reconciled,PASS,"sql_midnight=21, py_midnight=21"
+T09,Acceptance criteria: >=3 rules & precision/recall reported,PASS,"rules=4, combined_precision=53.34%, combined_recall=89.11%"
+T10,Data quality log documents applied fixes,PASS,"rules_logged=20, total_rows_affected=689"

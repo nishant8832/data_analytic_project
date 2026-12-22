@@ -1,0 +1,11 @@
+category,risk_level,txn_count,fraud_count,fraud_rate_pct,fraud_amount,avg_txn_amount
+Electronics,High,1354,92,6.79,6098758.98,7552.89
+Jewelry,High,1418,96,6.77,5193029.79,6659.86
+Online Shopping,High,1487,89,5.99,7565132.63,8111.61
+Dining,Medium,1185,28,2.36,142388.42,3521.05
+Entertainment,Medium,1244,15,1.21,69885.17,3232.66
+Fuel,Low,945,10,1.06,204895.71,3600.53
+Utilities,Low,939,8,0.85,134217.74,3131.85
+Travel,Medium,1061,9,0.85,102084.56,3318.14
+Grocery,Low,1130,8,0.71,138394.81,3472.47
+Pharmacy,Low,1233,3,0.24,65494.99,3156.46

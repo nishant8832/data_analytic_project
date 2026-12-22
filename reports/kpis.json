@@ -1,0 +1,85 @@
+{
+  "total_transactions": 11996,
+  "total_amount": 57605805.22,
+  "avg_amount": 4802.08,
+  "labelled_fraud_count": 358,
+  "fraud_rate_pct": 2.98,
+  "fraud_amount": 19714282.8,
+  "fraud_value_share_pct": 34.22,
+  "avg_fraud_ticket": 55067.83,
+  "midnight_velocity_bursts_detected": 21,
+  "midnight_velocity_true_fraud": 9,
+  "late_night_fraud_share_pct": 56.7,
+  "top_risk_region": "International",
+  "top_risk_region_fraud_rate_pct": 15.65,
+  "top_risk_category": "Electronics",
+  "top_risk_category_fraud_rate_pct": 6.79,
+  "rule_metrics": {
+    "R1_High_Amount": {
+      "tp": 192,
+      "fp": 226,
+      "fn": 166,
+      "tn": 11412,
+      "flagged": 418,
+      "precision_pct": 45.93,
+      "recall_pct": 53.63,
+      "f1_pct": 49.48,
+      "false_positive_rate_pct": 1.94
+    },
+    "R2_Velocity_10min": {
+      "tp": 55,
+      "fp": 23,
+      "fn": 303,
+      "tn": 11615,
+      "flagged": 78,
+      "precision_pct": 70.51,
+      "recall_pct": 15.36,
+      "f1_pct": 25.22,
+      "false_positive_rate_pct": 0.2
+    },
+    "R3_LateNight_HighRisk": {
+      "tp": 202,
+      "fp": 20,
+      "fn": 156,
+      "tn": 11618,
+      "flagged": 222,
+      "precision_pct": 90.99,
+      "recall_pct": 56.42,
+      "f1_pct": 69.65,
+      "false_positive_rate_pct": 0.17
+    },
+    "R4_Geo_CNP_Anomaly": {
+      "tp": 263,
+      "fp": 23,
+      "fn": 95,
+      "tn": 11615,
+      "flagged": 286,
+      "precision_pct": 91.96,
+      "recall_pct": 73.46,
+      "f1_pct": 81.68,
+      "false_positive_rate_pct": 0.2
+    },
+    "Combined_Any_Rule": {
+      "tp": 319,
+      "fp": 279,
+      "fn": 39,
+      "tn": 11359,
+      "flagged": 598,
+      "precision_pct": 53.34,
+      "recall_pct": 89.11,
+      "f1_pct": 66.73,
+      "false_positive_rate_pct": 2.4
+    },
+    "Combined_2Plus_Rules": {
+      "tp": 267,
+      "fp": 13,
+      "fn": 91,
+      "tn": 11625,
+      "flagged": 280,
+      "precision_pct": 95.36,
+      "recall_pct": 74.58,
+      "f1_pct": 83.7,
+      "false_positive_rate_pct": 0.11
+    }
+  }
+}

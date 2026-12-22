@@ -1,0 +1,7 @@
+rule_name,tp,fp,fn,tn
+R1_High_Amount,192,226,166,11412
+R2_Velocity_10min,55,23,303,11615
+R3_LateNight_HighRisk,202,20,156,11618
+R4_Geo_CNP_Anomaly,263,23,95,11615
+Combined_Any_Rule,319,279,39,11359
+Combined_2Plus_Rules,267,13,91,11625

@@ -1,0 +1,81 @@
+merchant_key,merchant_id,merchant_name,category,merchant_region,merchant_city,risk_level
+1,MRC001,Grocery Hub Guwahati #01,Grocery,East,Guwahati,Low
+2,MRC002,Utilities Hub Patna #02,Utilities,East,Patna,Low
+3,MRC003,Pharmacy Hub Pune #03,Pharmacy,West,Pune,Low
+4,MRC004,Fuel Hub Delhi #04,Fuel,North,Delhi,Low
+5,MRC005,Dining Hub Surat #05,Dining,West,Surat,Medium
+6,MRC006,Entertainment Hub Mumbai #06,Entertainment,West,Mumbai,Medium
+7,MRC007,Travel Hub Chennai #07,Travel,South,Chennai,Medium
+8,MRC008,Online Hub Raipur #08,Online Shopping,Central,Raipur,High
+9,MRC009,Electronics Hub Bhubaneswar #09,Electronics,East,Bhubaneswar,High
+10,MRC010,Jewelry Hub Kochi #10,Jewelry,South,Kochi,High
+11,MRC011,Grocery Hub Bhubaneswar #11,Grocery,East,Bhubaneswar,Low
+12,MRC012,Utilities Hub Dubai #12,Utilities,International,Dubai,Low
+13,MRC013,Pharmacy Hub Raipur #13,Pharmacy,Central,Raipur,Low
+14,MRC014,Fuel Hub New York #14,Fuel,International,New York,Low
+15,MRC015,Dining Hub Singapore #15,Dining,International,Singapore,Medium
+16,MRC016,Entertainment Hub Dubai #16,Entertainment,International,Dubai,Medium
+17,MRC017,Travel Hub Mumbai #17,Travel,West,Mumbai,Medium
+18,MRC018,Online Hub Pune #18,Online Shopping,West,Pune,High
+19,MRC019,Electronics Hub Bengaluru #19,Electronics,South,Bengaluru,High
+20,MRC020,Jewelry Hub Chennai #20,Jewelry,South,Chennai,High
+21,MRC021,Grocery Hub Chandigarh #21,Grocery,North,Chandigarh,Low
+22,MRC022,Utilities Hub Singapore #22,Utilities,International,Unknown,Low
+23,MRC023,Pharmacy Hub Ahmedabad #23,Pharmacy,West,Ahmedabad,Low
+24,MRC024,Fuel Hub Patna #24,Fuel,East,Patna,Low
+25,MRC025,Dining Hub Patna #25,Dining,East,Patna,Medium
+26,MRC026,Entertainment Hub Indore #26,Entertainment,Central,Indore,Medium
+27,MRC027,Travel Hub Chandigarh #27,Travel,North,Chandigarh,Medium
+28,MRC028,Online Hub Ahmedabad #28,Online Shopping,West,Ahmedabad,High
+29,MRC029,Electronics Hub Pune #29,Electronics,West,Pune,High
+30,MRC030,Jewelry Hub Kochi #30,Jewelry,South,Kochi,High
+31,MRC031,Grocery Hub Singapore #31,Grocery,International,Singapore,Low
+32,MRC032,Utilities Hub Nagpur #32,Utilities,Central,Nagpur,Low
+33,MRC033,Pharmacy Hub Mumbai #33,Pharmacy,West,Mumbai,Low
+34,MRC034,Fuel Hub New York #34,Fuel,International,New York,Low
+35,MRC035,Dining Hub Kolkata #35,Dining,East,Kolkata,Medium
+36,MRC036,Entertainment Hub Surat #36,Entertainment,West,Surat,Medium
+37,MRC037,Travel Hub Guwahati #37,Travel,East,Guwahati,Medium
+38,MRC038,Online Hub Kochi #38,Online Shopping,South,Kochi,High
+39,MRC039,Electronics Hub Ahmedabad #39,Electronics,West,Ahmedabad,High
+40,MRC040,Jewelry Hub Bengaluru #40,Jewelry,South,Bengaluru,High
+41,MRC041,Grocery Hub Nagpur #41,Grocery,Central,Nagpur,Low
+42,MRC042,Utilities Hub Chennai #42,Utilities,South,Chennai,Low
+43,MRC043,Pharmacy Hub Bengaluru #43,Pharmacy,South,Bengaluru,Low
+44,MRC044,Fuel Hub Bhopal #44,Fuel,Central,Bhopal,Low
+45,MRC045,Dining Hub London #45,Dining,International,London,Medium
+46,MRC046,Entertainment Hub Mumbai #46,Entertainment,West,Mumbai,Medium
+47,MRC047,Travel Hub Bhubaneswar #47,Travel,East,Bhubaneswar,Medium
+48,MRC048,Online Hub Patna #48,Online Shopping,East,Patna,High
+49,MRC049,Electronics Hub Chennai #49,Electronics,South,Chennai,High
+50,MRC050,Jewelry Hub Pune #50,Jewelry,West,Pune,High
+51,MRC051,Grocery Hub Kolkata #51,Grocery,East,Kolkata,Low
+52,MRC052,Utilities Hub Bhopal #52,Utilities,Central,Bhopal,Low
+53,MRC053,Pharmacy Hub Mumbai #53,Pharmacy,West,Mumbai,Low
+54,MRC054,Fuel Hub Bhopal #54,Fuel,Central,Bhopal,Low
+55,MRC055,Dining Hub Bhopal #55,Dining,Central,Bhopal,Medium
+56,MRC056,Entertainment Hub Mumbai #56,Entertainment,West,Mumbai,Medium
+57,MRC057,Travel Hub Kochi #57,Travel,South,Kochi,Medium
+58,MRC058,Online Hub Hyderabad #58,Online Shopping,South,Hyderabad,High
+59,MRC059,Electronics Hub Mumbai #59,Electronics,West,Mumbai,High
+60,MRC060,Jewelry Hub Bhubaneswar #60,Jewelry,East,Bhubaneswar,High
+61,MRC061,Grocery Hub Singapore #61,Grocery,International,Unknown,Low
+62,MRC062,Utilities Hub Singapore #62,Utilities,International,Singapore,Low
+63,MRC063,Pharmacy Hub Singapore #63,Pharmacy,International,Singapore,Low
+64,MRC064,Fuel Hub Lucknow #64,Fuel,North,Lucknow,Low
+65,MRC065,Dining Hub Nagpur #65,Dining,Central,Nagpur,Medium
+66,MRC066,Entertainment Hub Bengaluru #66,Entertainment,South,Bengaluru,Medium
+67,MRC067,Travel Hub New York #67,Travel,International,New York,Medium
+68,MRC068,Online Hub Patna #68,Online Shopping,East,Patna,High
+69,MRC069,Electronics Hub Hyderabad #69,Electronics,South,Hyderabad,High
+70,MRC070,Jewelry Hub Surat #70,Jewelry,West,Surat,High
+71,MRC071,Grocery Hub Patna #71,Grocery,East,Patna,Low
+72,MRC072,Utilities Hub Kochi #72,Utilities,South,Kochi,Low
+73,MRC073,Pharmacy Hub Chandigarh #73,Pharmacy,North,Chandigarh,Low
+74,MRC074,Fuel Hub London #74,Fuel,International,London,Low
+75,MRC075,Dining Hub Chennai #75,Dining,South,Unknown,Medium
+76,MRC076,Entertainment Hub Delhi #76,Entertainment,North,Delhi,Medium
+77,MRC077,Travel Hub New York #77,Travel,International,New York,Medium
+78,MRC078,Online Hub Kolkata #78,Online Shopping,East,Kolkata,High
+79,MRC079,Electronics Hub Singapore #79,Electronics,International,Singapore,High
+80,MRC080,Jewelry Hub Mumbai #80,Jewelry,West,Unknown,High

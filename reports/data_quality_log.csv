@@ -1,0 +1,21 @@
+table,issue,rule_applied,rows_affected
+dim_channel,Schema verification,Trim channel names and preserve 6 valid channels,0
+dim_customer,Duplicate customer IDs,Keep first record per customer_id and remove exact duplicates,8
+dim_customer,Inconsistent gender casing/codes,"Map f/female->Female, m/male->Male, trim whitespace",15
+dim_customer,Missing gender values,Impute missing gender as 'Other' to avoid dropping customers,5
+dim_customer,Inconsistent region casing/whitespace,Strip whitespace and convert home_region to Title Case,19
+dim_customer,Missing or invalid age (<18 or >100),Replace with valid median age (46),11
+dim_merchant,Inconsistent category casing/whitespace,Strip whitespace and convert category to Title Case,12
+dim_merchant,Missing merchant_city,Impute missing merchant_city with 'Unknown',4
+fact_transactions,Duplicate transactions,Keep first row per transaction_id and remove duplicates,120
+fact_transactions,Mixed timestamp formats,Parse DD-MM-YYYY and YYYY/MM/DD timestamps to ISO format,130
+fact_transactions,Unparseable timestamps,Drop rows with invalid/unparseable timestamp strings,0
+fact_transactions,Negative amount values,Exclude rows with amount < 0 from analytical totals,18
+fact_transactions,Zero amount values,Exclude rows with amount == 0 (invalid charge),10
+fact_transactions,"Sentinel/extreme amount (>=1,000,000)","Exclude sentinel outlier errors >= 1,000,000",6
+fact_transactions,Inconsistent status casing/whitespace,Trim whitespace and convert status to Title Case,89
+fact_transactions,Missing status values,Impute missing status with mode ('Approved'),25
+fact_transactions,Inconsistent txn_region casing/whitespace,Trim whitespace and convert txn_region to Title Case,110
+fact_transactions,Missing txn_region values,Impute missing txn_region from matched dim_merchant.merchant_region,44
+fact_transactions,Negative distance_from_home_km,Replace negative distances with median by domestic/international,10
+fact_transactions,Missing distance_from_home_km,Impute missing distances with median by domestic/international,53
